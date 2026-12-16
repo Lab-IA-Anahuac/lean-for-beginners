@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usa este libro, por favor cítelo así. / If you use this book, please cite it as below."
+type: book
+title: "Lean para principiantes: verificar demostraciones con una computadora / Lean for Beginners: Checking proofs with a computer"
+authors:
+  - family-names: "Ángel Ángel"
+    given-names: "José de Jesús"
+    affiliation: "Facultad de Ingeniería, Universidad Anáhuac México"
+date-released: 2026-12-16
+version: "1.0"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - proof assistant
+  - formal verification
+  - mathematics education
